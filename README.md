@@ -45,9 +45,16 @@ Commercial SIEMs and consultancies check these for a fee. Niyam checks them from
 
 ## Install
 
-```bash
-go install github.com/Breaktroughf1/niyam/cmd/niyam@latest
-```
+| Channel | Command |
+|---|---|
+| Homebrew | `brew install breaktroughf1/tap/niyam` |
+| npm | `npx niyam scan evidence/` |
+| PyPI | `uvx --from niyam-cli niyam scan evidence/` or `pipx install niyam-cli` |
+| Go | `go install github.com/Breaktroughf1/niyam/cmd/niyam@latest` |
+| Container | `docker run --rm -v "$PWD:/src:ro" ghcr.io/breaktroughf1/niyam version` |
+| Binaries | [GitHub releases](https://github.com/Breaktroughf1/niyam/releases) |
+
+The npm and PyPI packages contain no binary: on first run they download the release archive for your platform and refuse it unless its SHA-256 matches the value pinned from the release's Sigstore-verified `checksums.txt`.
 
 It is a single static binary with no dependencies. Releases are signed with cosign and come with SLSA provenance.
 

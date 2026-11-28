@@ -16,6 +16,9 @@ First release.
 - `niyam incident new` produces a CERT-In worksheet with the 6-hour deadline in IST and the Annexure I categories.
 - Read-only collector scripts for AWS, Azure, GCP and hosts.
 
+### Distribution
+- Distribution: Homebrew (`breaktroughf1/tap/niyam`), npm (`niyam`), PyPI (`niyam-cli`) and a signed container image (`ghcr.io/breaktroughf1/niyam`). The npm and PyPI packages download the release archive and check it against SHA-256 values pinned from the Sigstore-verified `checksums.txt`.
+
 ### Security
 - Built with Go 1.27.4; Go 1.24 has standard-library vulnerabilities. CI runs govulncheck, CodeQL and OpenSSF Scorecard.
 - Every GitHub Action is pinned to a commit SHA.

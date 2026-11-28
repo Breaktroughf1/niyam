@@ -1,0 +1,44 @@
+{
+  "name": "niyam",
+  "version": "0.0.0",
+  "description": "CERT-In Directions and SEBI CSCRF evidence scanner for cloud exports, hosts and repositories (installs the signed niyam binary)",
+  "keywords": [
+    "cert-in",
+    "sebi",
+    "cscrf",
+    "compliance",
+    "india",
+    "audit",
+    "logging",
+    "evidence"
+  ],
+  "homepage": "https://github.com/Breaktroughf1/niyam",
+  "bugs": "https://github.com/Breaktroughf1/niyam/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Breaktroughf1/niyam.git"
+  },
+  "license": "Apache-2.0",
+  "author": "Breaktrough (https://breaktroughf1.com)",
+  "bin": {
+    "niyam": "bin/niyam.js"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "os": [
+    "darwin",
+    "linux",
+    "win32"
+  ],
+  "cpu": [
+    "x64",
+    "arm64"
+  ]
+}

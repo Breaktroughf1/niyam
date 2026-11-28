@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "niyam-cli"
+version = "0.0.0"
+description = "CERT-In Directions and SEBI CSCRF evidence scanner for cloud exports, hosts and repositories (runs the signed niyam binary)"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [{ name = "Breaktrough" }]
+keywords = ["cert-in", "sebi", "cscrf", "compliance", "india", "audit", "logging", "evidence"]
+classifiers = [
+  "Environment :: Console",
+  "Operating System :: MacOS",
+  "Operating System :: POSIX :: Linux",
+  "Operating System :: Microsoft :: Windows",
+  "Topic :: Security",
+  "Topic :: Software Development :: Quality Assurance",
+]
+
+[project.urls]
+Homepage = "https://github.com/Breaktroughf1/niyam"
+Source = "https://github.com/Breaktroughf1/niyam"
+Issues = "https://github.com/Breaktroughf1/niyam/issues"
+
+[project.scripts]
+niyam = "niyam_cli.__main__:main"
+
+[tool.setuptools.package-data]
+niyam_cli = ["py.typed"]
