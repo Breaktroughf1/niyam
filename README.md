@@ -1,5 +1,9 @@
 # Niyam
 
+[![ci](https://github.com/Breaktroughf1/niyam/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Breaktroughf1/niyam/actions/workflows/ci.yml)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/Breaktroughf1/niyam/badge)](https://scorecard.dev/viewer/?uri=github.com/Breaktroughf1/niyam)
+[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+
 **Audit-ready, every day.** Niyam is a free, offline evidence scanner that tells Indian companies, control by control, where their cloud, servers and repositories stand against the **CERT-In Directions (28 April 2022)** and **SEBI's Cybersecurity and Cyber Resilience Framework (CSCRF)**. It then produces the evidence pack auditors ask for.
 
 ```text
