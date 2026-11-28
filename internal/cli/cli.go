@@ -151,6 +151,7 @@ func cmdScan(args []string, env Env) error {
 	profPath := fs.String("profile", "niyam.json", "profile path")
 	format := fs.String("format", "text", "output: "+strings.Join(report.Formats, ", "))
 	output := fs.String("output", "", "write the report to a file")
+	fs.StringVar(output, "o", "", "shorthand for --output")
 	failOn := fs.String("fail-on", "not-met", "exit 1 when any control is: not-met, partial (partial or worse), or none")
 	refsPath := fs.String("references", "", "JSON map of control ID to regulation reference")
 	packList := fs.String("packs", "auto", "comma-separated packs ("+strings.Join(packs.Names(), ", ")+"); auto adds sebi-cscrf when the profile sets it")
