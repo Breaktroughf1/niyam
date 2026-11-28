@@ -12,9 +12,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/BreaktroughF1/niyam/internal/checks"
-	"github.com/BreaktroughF1/niyam/internal/inputs"
-	"github.com/BreaktroughF1/niyam/internal/packs"
+	"github.com/Breaktroughf1/niyam/internal/checks"
+	"github.com/Breaktroughf1/niyam/internal/inputs"
+	"github.com/Breaktroughf1/niyam/internal/packs"
 )
 
 // PackResult is one evaluated pack.
@@ -232,7 +232,7 @@ func sarif(w io.Writer, r *Report) error {
 	}
 	doc := map[string]any{"$schema": "https://json.schemastore.org/sarif-2.1.0.json", "version": "2.1.0",
 		"runs": []any{map[string]any{"tool": map[string]any{"driver": map[string]any{"name": "niyam", "version": r.Version,
-			"informationUri": "https://github.com/BreaktroughF1/niyam", "rules": rules}}, "results": results}}}
+			"informationUri": "https://github.com/Breaktroughf1/niyam", "rules": rules}}, "results": results}}}
 	e := json.NewEncoder(w)
 	e.SetIndent("", "  ")
 	return e.Encode(doc)

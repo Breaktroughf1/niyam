@@ -9,7 +9,7 @@ import (
 	"os"
 	"sort"
 
-	"github.com/BreaktroughF1/niyam/internal/checks"
+	"github.com/Breaktroughf1/niyam/internal/checks"
 )
 
 //go:embed *.json

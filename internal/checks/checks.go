@@ -9,8 +9,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/BreaktroughF1/niyam/internal/inputs"
-	"github.com/BreaktroughF1/niyam/internal/profile"
+	"github.com/Breaktroughf1/niyam/internal/inputs"
+	"github.com/Breaktroughf1/niyam/internal/profile"
 )
 
 // Status of a result.

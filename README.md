@@ -46,7 +46,7 @@ Commercial SIEMs and consultancies check these for a fee. Niyam checks them from
 ## Install
 
 ```bash
-go install github.com/BreaktroughF1/niyam/cmd/niyam@latest
+go install github.com/Breaktroughf1/niyam/cmd/niyam@latest
 ```
 
 It is a single static binary with no dependencies. Releases are signed with cosign and come with SLSA provenance.
@@ -156,7 +156,7 @@ jobs:
       - uses: aws-actions/configure-aws-credentials@v4   # read-only role
         with: {role-to-assume: "arn:aws:iam::<acct>:role/niyam-readonly", aws-region: ap-south-1}
       - run: scripts/collect-aws.sh evidence ap-south-1 ap-south-2
-      - run: go run github.com/BreaktroughF1/niyam/cmd/niyam@latest scan evidence docs sbom --format markdown --output evidence-pack.md --fail-on none
+      - run: go run github.com/Breaktroughf1/niyam/cmd/niyam@latest scan evidence docs sbom --format markdown --output evidence-pack.md --fail-on none
       - uses: actions/upload-artifact@v4
         with: {name: evidence-pack, path: evidence-pack.md}
 ```

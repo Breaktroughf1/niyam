@@ -7,8 +7,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/BreaktroughF1/niyam/internal/inputs"
-	"github.com/BreaktroughF1/niyam/internal/profile"
+	"github.com/Breaktroughf1/niyam/internal/inputs"
+	"github.com/Breaktroughf1/niyam/internal/profile"
 )
 
 var now = time.Date(2026, 11, 27, 0, 0, 0, 0, time.UTC)

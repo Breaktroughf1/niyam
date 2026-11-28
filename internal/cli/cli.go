@@ -13,12 +13,12 @@ import (
 	"strings"
 	"time"
 
-	"github.com/BreaktroughF1/niyam/internal/checks"
-	"github.com/BreaktroughF1/niyam/internal/incident"
-	"github.com/BreaktroughF1/niyam/internal/inputs"
-	"github.com/BreaktroughF1/niyam/internal/packs"
-	"github.com/BreaktroughF1/niyam/internal/profile"
-	"github.com/BreaktroughF1/niyam/internal/report"
+	"github.com/Breaktroughf1/niyam/internal/checks"
+	"github.com/Breaktroughf1/niyam/internal/incident"
+	"github.com/Breaktroughf1/niyam/internal/inputs"
+	"github.com/Breaktroughf1/niyam/internal/packs"
+	"github.com/Breaktroughf1/niyam/internal/profile"
+	"github.com/Breaktroughf1/niyam/internal/report"
 )
 
 // Exit codes.

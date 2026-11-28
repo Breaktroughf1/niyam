@@ -1,4 +1,4 @@
-module github.com/BreaktroughF1/niyam
+module github.com/Breaktroughf1/niyam
 
 go 1.27.0
 

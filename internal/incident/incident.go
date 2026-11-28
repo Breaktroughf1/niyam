@@ -8,7 +8,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/BreaktroughF1/niyam/internal/profile"
+	"github.com/Breaktroughf1/niyam/internal/profile"
 )
 
 // Window is the CERT-In reporting window.
