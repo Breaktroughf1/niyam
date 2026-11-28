@@ -171,6 +171,22 @@ jobs:
 - Region checks only cover where logs are *stored* in the scanned exports; replicas and backups elsewhere are not detected.
 - The CERT-In Annexure I categories used by `niyam incident` were transcribed from the Directions; check them against the official text.
 
+## Verifying a release
+
+```bash
+cosign verify-blob --bundle checksums.txt.sigstore.json \
+  --certificate-identity "https://github.com/Breaktroughf1/niyam/.github/workflows/release.yml@refs/tags/vX.Y.Z" \
+  --certificate-oidc-issuer https://token.actions.githubusercontent.com checksums.txt
+```
+
+```bash
+sha256sum --ignore-missing -c checksums.txt
+```
+
+```bash
+gh attestation verify niyam_X.Y.Z_linux_amd64.tar.gz --repo Breaktroughf1/niyam
+```
+
 ## License
 
 Apache-2.0
