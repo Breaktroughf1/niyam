@@ -1,0 +1,6 @@
+/var/log/nginx/*.log {
+    daily
+    rotate 200
+    compress
+    missingok
+}

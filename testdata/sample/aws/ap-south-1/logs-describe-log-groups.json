@@ -1,0 +1,13 @@
+{
+  "logGroups": [
+    {
+      "logGroupName": "/aws/lambda/kyc",
+      "retentionInDays": 365,
+      "arn": "arn:aws:logs:ap-south-1:111122223333:log-group:/aws/lambda/kyc:*"
+    },
+    {
+      "logGroupName": "/aws/rds/ledger",
+      "arn": "arn:aws:logs:ap-south-1:111122223333:log-group:/aws/rds/ledger:*"
+    }
+  ]
+}

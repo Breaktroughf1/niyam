@@ -1,0 +1,25 @@
+{
+  "id": "sebi-cscrf-2024",
+  "title": "SEBI Cybersecurity and Cyber Resilience Framework (circular of 20 August 2024)",
+  "note": "Requirements differ by regulated-entity category and have been amended since issue. Set sebiCscrf.logRetentionDays to your category's requirement and confirm every mapping against the circular, its annexures and later amendments.",
+  "controls": [
+    {"id": "CSCRF-01", "title": "SBOM for critical systems",
+     "requirement": "Obtain and maintain a software bill of materials for critical systems.",
+     "checks": ["NY-SBOM-001", "NY-SBOM-002"]},
+    {"id": "CSCRF-02", "title": "Logging and log retention",
+     "requirement": "Collect and retain logs of critical systems for the period applicable to the entity's category, with an account-wide audit trail.",
+     "checks": ["NY-LOG-001", "NY-LOG-006", "NY-LOG-007", "NY-LOG-003", "NY-LOG-004"], "cscrfRetention": true},
+    {"id": "CSCRF-03", "title": "Log storage location",
+     "requirement": "Store logs within India.",
+     "checks": ["NY-LOG-002"]},
+    {"id": "CSCRF-04", "title": "Incident reporting",
+     "requirement": "Report cyber incidents to SEBI and CERT-In within the prescribed timelines (CERT-In: 6 hours).",
+     "checks": ["NY-IR-001"]},
+    {"id": "CSCRF-05", "title": "Time synchronisation",
+     "requirement": "Synchronise system clocks with NIC/NPL time sources.",
+     "checks": ["NY-NTP-001"]},
+    {"id": "CSCRF-06", "title": "Governance and contacts",
+     "requirement": "Maintain a documented entity profile and designated security contacts.",
+     "checks": ["NY-PRF-001", "NY-POC-001"]}
+  ]
+}

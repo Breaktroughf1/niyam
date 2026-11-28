@@ -1,0 +1,9 @@
+{
+  "logGroups": [
+    {
+      "logGroupName": "/aws/lambda/marketing",
+      "retentionInDays": 180,
+      "arn": "arn:aws:logs:us-east-1:111122223333:log-group:/aws/lambda/marketing:*"
+    }
+  ]
+}

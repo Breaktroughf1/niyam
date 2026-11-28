@@ -1,0 +1,4 @@
+/var/log/app/*.log {
+    rotate 10
+    missingok
+}

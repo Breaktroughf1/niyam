@@ -1,0 +1,106 @@
+{
+  "format_version": "1.2",
+  "terraform_version": "1.9.5",
+  "planned_values": {
+    "root_module": {
+      "resources": [
+        {
+          "address": "aws_cloudwatch_log_group.app",
+          "type": "aws_cloudwatch_log_group",
+          "values": {
+            "name": "/ecs/payments-api",
+            "retention_in_days": 30
+          }
+        },
+        {
+          "address": "aws_cloudwatch_log_group.audit",
+          "type": "aws_cloudwatch_log_group",
+          "values": {
+            "name": "/audit",
+            "retention_in_days": 0
+          }
+        },
+        {
+          "address": "aws_cloudtrail.main",
+          "type": "aws_cloudtrail",
+          "values": {
+            "is_multi_region_trail": false,
+            "enable_log_file_validation": false
+          }
+        },
+        {
+          "address": "aws_s3_bucket_lifecycle_configuration.logs",
+          "type": "aws_s3_bucket_lifecycle_configuration",
+          "values": {
+            "bucket": "acme-prod-logs",
+            "rule": [
+              {
+                "id": "expire",
+                "status": "Enabled",
+                "expiration": [
+                  {
+                    "days": 90
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "address": "aws_s3_bucket_lifecycle_configuration.assets",
+          "type": "aws_s3_bucket_lifecycle_configuration",
+          "values": {
+            "bucket": "acme-assets",
+            "rule": [
+              {
+                "id": "expire",
+                "status": "Enabled",
+                "expiration": [
+                  {
+                    "days": 7
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "child_modules": [
+        {
+          "address": "module.analytics",
+          "resources": [
+            {
+              "address": "module.analytics.azurerm_log_analytics_workspace.main",
+              "type": "azurerm_log_analytics_workspace",
+              "values": {
+                "name": "law-prod",
+                "location": "Central India"
+              }
+            },
+            {
+              "address": "module.analytics.google_logging_project_bucket_config.archive",
+              "type": "google_logging_project_bucket_config",
+              "values": {
+                "location": "us-central1",
+                "retention_days": 400,
+                "bucket_id": "archive"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "configuration": {
+    "provider_config": {
+      "aws": {
+        "name": "aws",
+        "expressions": {
+          "region": {
+            "constant_value": "ap-south-1"
+          }
+        }
+      }
+    }
+  }
+}
