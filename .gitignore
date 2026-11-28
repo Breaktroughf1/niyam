@@ -2,5 +2,5 @@
 /dist/
 coverage.out
 *.sarif
-evidence-pack.md
-incident-*.md
+/evidence-pack.md
+/incident-*.md
