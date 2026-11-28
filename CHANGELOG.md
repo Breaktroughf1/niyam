@@ -1,6 +1,8 @@
 # Changelog
 
-## [Unreleased]
+## v0.1.0 — 2026-11-28
+
+First release.
 
 ### Added
 - `niyam scan` reads:
@@ -13,3 +15,8 @@
 - Text, JSON, SARIF 2.1.0 and Markdown evidence-pack output. Regulation references can be overridden, and `SOURCE_DATE_EPOCH` gives reproducible output.
 - `niyam incident new` produces a CERT-In worksheet with the 6-hour deadline in IST and the Annexure I categories.
 - Read-only collector scripts for AWS, Azure, GCP and hosts.
+
+### Security
+- Built with Go 1.27.4; Go 1.24 has standard-library vulnerabilities. CI runs govulncheck, CodeQL and OpenSSF Scorecard.
+- Every GitHub Action is pinned to a commit SHA.
+- Releases are signed as a Sigstore bundle (`checksums.txt.sigstore.json`) and carry SLSA provenance and SBOMs.
