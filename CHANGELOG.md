@@ -1,0 +1,15 @@
+# Changelog
+
+## [Unreleased]
+
+### Added
+- `niyam scan` reads:
+  - Terraform plan/state JSON;
+  - AWS (CloudWatch Logs, CloudTrail, VPC flow logs), Azure Log Analytics and GCP Logging exports;
+  - chrony/ntpd/timesyncd, journald and logrotate configs (with inherited defaults);
+  - Loki and Elasticsearch ILM configs;
+  - security.txt, incident response documents, and CycloneDX/SPDX SBOMs.
+- 13 checks, rolled up into CERT-In (2022 Directions) and SEBI CSCRF control packs. A separate CSCRF retention target is supported.
+- Text, JSON, SARIF 2.1.0 and Markdown evidence-pack output. Regulation references can be overridden, and `SOURCE_DATE_EPOCH` gives reproducible output.
+- `niyam incident new` produces a CERT-In worksheet with the 6-hour deadline in IST and the Annexure I categories.
+- Read-only collector scripts for AWS, Azure, GCP and hosts.

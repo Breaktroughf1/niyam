@@ -1,0 +1,29 @@
+{
+  "organisation": "Acme Payments Pvt Ltd",
+  "entityTypes": [
+    "body-corporate",
+    "service-provider"
+  ],
+  "certInPointOfContact": {
+    "name": "Priya Raman",
+    "designation": "CISO",
+    "email": "security@acme.example",
+    "phone": "+91-80-4000-0000"
+  },
+  "logRetentionDays": 180,
+  "criticalSystems": [
+    {
+      "name": "payments-api",
+      "sbom": "sbom/payments-api.cdx.json"
+    },
+    {
+      "name": "ledger"
+    },
+    {
+      "name": "kyc-service"
+    }
+  ],
+  "sebiCscrf": {
+    "category": "qualified"
+  }
+}

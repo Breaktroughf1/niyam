@@ -1,0 +1,20 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "name": "ledger",
+  "creationInfo": {
+    "created": "2026-11-20T10:00:00Z"
+  },
+  "packages": [
+    {
+      "name": "spring-core",
+      "versionInfo": "6.1.14"
+    },
+    {
+      "name": "jackson-databind",
+      "versionInfo": "2.17.2"
+    },
+    {
+      "name": "log4j-core"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+/niyam
+/dist/
+coverage.out
+*.sarif
+evidence-pack.md
+incident-*.md

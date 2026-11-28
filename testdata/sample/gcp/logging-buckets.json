@@ -1,0 +1,10 @@
+[
+  {
+    "name": "projects/acme/locations/asia-south1/buckets/_Default",
+    "retentionDays": 30
+  },
+  {
+    "name": "projects/acme/locations/asia-south1/buckets/audit",
+    "retentionDays": 400
+  }
+]

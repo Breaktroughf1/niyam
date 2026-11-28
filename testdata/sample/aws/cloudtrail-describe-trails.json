@@ -1,0 +1,10 @@
+{
+  "trailList": [
+    {
+      "Name": "org-trail",
+      "IsMultiRegionTrail": true,
+      "LogFileValidationEnabled": true,
+      "HomeRegion": "ap-south-1"
+    }
+  ]
+}

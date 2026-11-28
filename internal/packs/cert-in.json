@@ -1,0 +1,22 @@
+{
+  "id": "cert-in-2022",
+  "title": "CERT-In Directions under section 70B(6) of the IT Act, 2000 (28 April 2022)",
+  "note": "Applies to service providers, intermediaries, data centres, body corporates and government organisations. Confirm paragraph references and the CERT-In FAQs before relying on this mapping.",
+  "controls": [
+    {"id": "CERTIN-01", "title": "Clock synchronisation",
+     "requirement": "Synchronise ICT system clocks with the NTP servers of NIC or NPL, or with servers traceable to them.",
+     "checks": ["NY-NTP-001"]},
+    {"id": "CERTIN-02", "title": "Incident reporting within 6 hours",
+     "requirement": "Report the cyber incident types listed in Annexure I to CERT-In within 6 hours of noticing them or being notified of them.",
+     "checks": ["NY-IR-001"]},
+    {"id": "CERTIN-03", "title": "Point of contact",
+     "requirement": "Designate a point of contact to interface with CERT-In and communicate their details.",
+     "checks": ["NY-POC-001", "NY-POC-002"]},
+    {"id": "CERTIN-04", "title": "Logs of all ICT systems for 180 days",
+     "requirement": "Enable logs of all ICT systems and maintain them securely for a rolling period of 180 days.",
+     "checks": ["NY-LOG-001", "NY-LOG-006", "NY-LOG-007", "NY-LOG-003", "NY-LOG-004"]},
+    {"id": "CERTIN-05", "title": "Logs within Indian jurisdiction",
+     "requirement": "Maintain the logs within the Indian jurisdiction.",
+     "checks": ["NY-LOG-002"]}
+  ]
+}

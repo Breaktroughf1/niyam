@@ -1,0 +1,17 @@
+{
+  "logs-180": {
+    "policy": {
+      "phases": {
+        "hot": {
+          "min_age": "0ms"
+        },
+        "delete": {
+          "min_age": "200d",
+          "actions": {
+            "delete": {}
+          }
+        }
+      }
+    }
+  }
+}
