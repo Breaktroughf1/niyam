@@ -48,7 +48,7 @@ Commercial SIEMs and consultancies check these for a fee. Niyam checks them from
 | Channel | Command |
 |---|---|
 | Homebrew | `brew install breaktroughf1/tap/niyam` |
-| npm | `npx niyam scan evidence/` |
+| npm | `npx @breaktroughf1/niyam scan evidence/` |
 | PyPI | `uvx --from niyam-cli niyam scan evidence/` or `pipx install niyam-cli` |
 | Go | `go install github.com/Breaktroughf1/niyam/cmd/niyam@latest` |
 | Container | `docker run --rm -v "$PWD:/src:ro" ghcr.io/breaktroughf1/niyam version` |

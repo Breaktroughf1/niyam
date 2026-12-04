@@ -1,5 +1,5 @@
 {
-  "name": "niyam",
+  "name": "@breaktroughf1/niyam",
   "version": "0.0.0",
   "description": "CERT-In Directions and SEBI CSCRF evidence scanner for cloud exports, hosts and repositories (installs the signed niyam binary)",
   "keywords": [

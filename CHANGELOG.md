@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+### Changed
+- The npm package is published as `@breaktroughf1/niyam` under the Breaktroughf1 npm organization (`npx @breaktroughf1/niyam`). The command it installs is still `niyam`; the PyPI, Homebrew, Go and container names are unchanged.
+
 ## v0.1.0 — 2026-11-28
 
 First release.
