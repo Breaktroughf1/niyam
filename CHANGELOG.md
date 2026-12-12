@@ -5,6 +5,9 @@
 ### Changed
 - The npm package is published as `@breaktroughf1/niyam` under the Breaktroughf1 npm organization (`npx @breaktroughf1/niyam`). The command it installs is still `niyam`; the PyPI, Homebrew, Go and container names are unchanged.
 
+### Security
+- Built with Go 1.27.5, which fixes standard-library vulnerabilities in net/http and encoding/json (including GO-2026-7038 and GO-2026-7049) that govulncheck reports as reachable from Go 1.27.4.
+
 ## v0.1.0 — 2026-11-28
 
 First release.
