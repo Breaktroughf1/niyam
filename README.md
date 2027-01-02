@@ -162,11 +162,11 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with: {persist-credentials: false}
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with: {repository: Breaktroughf1/niyam, ref: v0.1.0, path: .niyam, persist-credentials: false}   # pin to the release commit SHA
+        with: {repository: Breaktroughf1/niyam, ref: v0.1.1, path: .niyam, persist-credentials: false}   # pin to the release commit SHA
       - uses: aws-actions/configure-aws-credentials@45666896f5d8e0f10ae255413f3a4cdd03bdc8f5 # v6.3.1, read-only role
         with: {role-to-assume: "arn:aws:iam::<acct>:role/niyam-readonly", aws-region: ap-south-1}
       - run: .niyam/scripts/collect-aws.sh evidence ap-south-1 ap-south-2
-      - run: go run github.com/Breaktroughf1/niyam/cmd/niyam@v0.1.0 scan evidence docs sbom --format markdown --output evidence-pack.md --fail-on none
+      - run: go run github.com/Breaktroughf1/niyam/cmd/niyam@v0.1.1 scan evidence docs sbom --format markdown --output evidence-pack.md --fail-on none
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with: {name: evidence-pack, path: evidence-pack.md}
 ```
